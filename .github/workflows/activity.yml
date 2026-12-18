@@ -1,0 +1,36 @@
+name: Refresh public GitHub activity
+on:
+  schedule:
+    - cron: '23 3 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['scripts/activity.mjs', '.github/workflows/activity.yml']
+permissions:
+  contents: write
+concurrency:
+  group: public-profile-activity
+jobs:
+  refresh:
+    if: github.repository == 'afzalrehman/afzalrehman'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/activity.mjs
+      - name: Update only the activity card on the metrics branch
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          endpoint="repos/$GITHUB_REPOSITORY/contents/activity.svg"
+          sha=$(gh api "$endpoint?ref=metrics" --jq .sha)
+          if [ "$sha" != "$(git hash-object activity.svg)" ]; then
+            gh api --method PUT "$endpoint" -f branch=metrics -f sha="$sha" \
+              -f message="Refresh public activity" -f content="$(base64 -w0 activity.svg)" --silent
+          fi
