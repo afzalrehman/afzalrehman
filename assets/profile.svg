@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">Muhammad Afzal | AI Engineer &amp; Software Engineer</title>
+  <desc id="desc">Karachi, Pakistan. A network of connected nodes converges on a pair of code brackets.</desc>
+  <defs>
+    <linearGradient id="base" x2="1" y2=".3">
+      <stop stop-color="#091226"/><stop offset="1" stop-color="#101933"/>
+    </linearGradient>
+    <radialGradient id="light">
+      <stop stop-color="#4541bf" stop-opacity=".54"/><stop offset="1" stop-color="#3638a2" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="1.5" fill="#a5b4fc" opacity=".19"/>
+    </pattern>
+    <linearGradient id="wire">
+      <stop stop-color="#6c67ff" stop-opacity=".1"/><stop offset=".5" stop-color="#949aff"/><stop offset="1" stop-color="#51ecd6"/>
+    </linearGradient>
+    <clipPath id="card"><rect width="1200" height="300" rx="24"/></clipPath>
+  </defs>
+  <g clip-path="url(#card)">
+    <rect width="1200" height="300" fill="url(#base)"/>
+    <ellipse cx="969" cy="146" rx="370" ry="315" fill="url(#light)"/>
+    <rect x="720" width="480" height="300" fill="url(#dots)"/>
+    <g fill="none" stroke="url(#wire)" stroke-width="2.5">
+      <path d="M695 53 H775 C842 53 822 150 907 150 H1158"/>
+      <path d="M715 150 H814 C881 150 845 52 942 52 H1092 L1168 128"/>
+      <path d="M695 247 H775 C842 247 822 150 907 150 H1024 C1100 150 1080 60 1210 60"/>
+      <path d="M715 150 H814 C881 150 845 248 942 248 H1092 L1168 172"/>
+      <path d="M938 150 H1024 C1100 150 1080 240 1210 240"/>
+    </g>
+    <g fill="#111d3a" stroke="#a5aeff" stroke-width="3">
+      <circle cx="775" cy="53" r="8"/><circle cx="775" cy="247" r="8"/><circle cx="816" cy="150" r="9"/>
+      <circle cx="942" cy="52" r="6"/><circle cx="942" cy="248" r="6"/>
+    </g>
+    <g fill="#57efcf"><circle cx="1092" cy="52" r="7"/><circle cx="1092" cy="248" r="7"/><circle cx="1158" cy="150" r="6"/></g>
+    <rect x="899" y="80" width="140" height="140" rx="38" fill="#101934" stroke="#959cff" stroke-width="3"/>
+    <path d="M948 127 L924 150 L948 173 M990 127 L1014 150 L990 173" fill="none" stroke="#f0f4ff" stroke-linecap="round" stroke-linejoin="round" stroke-width="8"/>
+    <path d="M977 118 L961 182" stroke="#58edd5" stroke-linecap="round" stroke-width="8"/>
+    <g font-family="Segoe UI, Arial, sans-serif">
+      <path d="M64 68 H104" stroke="#57efcf" stroke-width="4"/>
+      <text x="120" y="76" fill="#73ecd9" font-size="22" font-weight="600" letter-spacing="4">KARACHI, PAKISTAN</text>
+      <text x="60" y="166" font-size="78" font-weight="700" letter-spacing="-3" fill="#f6f8ff">Muhammad Afzal</text>
+      <text x="64" y="230" font-size="37" font-weight="500" fill="#c5d0ff">AI Engineer &amp; Software Engineer</text>
+    </g>
+  </g>
+</svg>
